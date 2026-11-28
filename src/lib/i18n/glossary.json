@@ -146,7 +146,9 @@
         }
       ],
       "forbidden": {
-        "de": ["Messung erfassen"],
+        "de": [
+          "Messung erfassen"
+        ],
         "en": [],
         "fr": [],
         "es": [],
@@ -556,7 +558,7 @@
           "name": "Напомнить позже"
         },
         "zh-CN": {
-          "name": "稍后提醒我（{minutes} 分钟）"
+          "name": "稍后提醒我（{minutes}分钟）"
         }
       },
       "anchors": [
@@ -870,7 +872,10 @@
             "wholeWord": true
           }
         ],
-        "es": ["atención preventiva", "recordatorios preventivos"],
+        "es": [
+          "atención preventiva",
+          "recordatorios preventivos"
+        ],
         "it": [
           {
             "text": "Prevenzione",
@@ -880,8 +885,12 @@
           "promemoria di prevenzione"
         ],
         "pl": [],
-        "ko": ["예방 관리"],
-        "nl": ["preventieve zorg"],
+        "ko": [
+          "예방 관리"
+        ],
+        "nl": [
+          "preventieve zorg"
+        ],
         "pt-BR": [
           "cuidados preventivos",
           {
@@ -963,21 +972,34 @@
           "Check-up",
           "Erinnerung zum Messen"
         ],
-        "en": ["checkup", "measurement reminder"],
-        "fr": ["rappel de mesure", "rappels de mesure"],
+        "en": [
+          "checkup",
+          "measurement reminder"
+        ],
+        "fr": [
+          "rappel de mesure",
+          "rappels de mesure"
+        ],
         "es": [
           "recordatorio de medición",
           "recordatorios de medición",
           "chequeo"
         ],
-        "it": ["promemoria di misurazione", "promemoria misurazione"],
+        "it": [
+          "promemoria di misurazione",
+          "promemoria misurazione"
+        ],
         "pl": [
           "przypomnienie o pomiar",
           "przypomnienia o pomiar",
           "przypomnień o pomiar"
         ],
-        "ko": ["측정 알림"],
-        "nl": ["meetherinnering"],
+        "ko": [
+          "측정 알림"
+        ],
+        "nl": [
+          "meetherinnering"
+        ],
         "pt-BR": [
           "lembrete de medição",
           "lembretes de medição",
@@ -1080,8 +1102,14 @@
             "caseSensitive": true
           }
         ],
-        "en": ["appointment"],
-        "fr": ["consultation", "visite médicale", "visites médicales"],
+        "en": [
+          "appointment"
+        ],
+        "fr": [
+          "consultation",
+          "visite médicale",
+          "visites médicales"
+        ],
         "es": [
           {
             "text": "visita",
@@ -1092,9 +1120,15 @@
             "wholeWord": true
           }
         ],
-        "it": ["appuntament"],
+        "it": [
+          "appuntament"
+        ],
         "pl": [],
-        "ko": ["진료 예약", "병원 방문", "예약된 방문"],
+        "ko": [
+          "진료 예약",
+          "병원 방문",
+          "예약된 방문"
+        ],
         "nl": [
           {
             "text": "afspraak",
@@ -1105,7 +1139,9 @@
             "wholeWord": true
           }
         ],
-        "pt-BR": ["compromisso"],
+        "pt-BR": [
+          "compromisso"
+        ],
         "ru": [
           "приём у врач",
           "приёма у врач",
@@ -1182,15 +1218,24 @@
         }
       ],
       "forbidden": {
-        "de": ["Behandlungsreihe", "Behandlungskurs"],
-        "en": ["treatment course"],
+        "de": [
+          "Behandlungsreihe",
+          "Behandlungskurs"
+        ],
+        "en": [
+          "treatment course"
+        ],
         "fr": [],
         "es": [],
         "it": [],
         "pl": [],
-        "ko": ["치료 코스"],
+        "ko": [
+          "치료 코스"
+        ],
         "nl": [],
-        "pt-BR": ["curso de tratamento"],
+        "pt-BR": [
+          "curso de tratamento"
+        ],
         "ru": [],
         "zh-CN": []
       }
@@ -1330,8 +1375,12 @@
           "wyniku laboratoryjn",
           "wynikiem laboratoryjn"
         ],
-        "ko": ["검사 수치"],
-        "nl": ["labwaarde"],
+        "ko": [
+          "검사 수치"
+        ],
+        "nl": [
+          "labwaarde"
+        ],
         "pt-BR": [
           "valor laboratorial",
           "valores laboratoriais",
@@ -1759,16 +1808,39 @@
         }
       ],
       "forbidden": {
-        "de": ["Anfallstagebuch", "Anfallsprotokoll"],
-        "en": ["seizure log", "seizure calendar"],
+        "de": [
+          "Anfallstagebuch",
+          "Anfallsprotokoll"
+        ],
+        "en": [
+          "seizure log",
+          "seizure calendar"
+        ],
         "fr": [],
         "es": [],
         "it": [],
-        "pl": ["dziennik napad", "kalendarz napad", "rejestr napad"],
-        "ko": ["발작 다이어리", "발작 캘린더"],
-        "nl": ["aanvallendagboek", "aanvalslogboek", "aanvalskalender"],
-        "pt-BR": ["registro de crises", "calendário de crises"],
-        "ru": ["журнал приступ", "календарь приступ"],
+        "pl": [
+          "dziennik napad",
+          "kalendarz napad",
+          "rejestr napad"
+        ],
+        "ko": [
+          "발작 다이어리",
+          "발작 캘린더"
+        ],
+        "nl": [
+          "aanvallendagboek",
+          "aanvalslogboek",
+          "aanvalskalender"
+        ],
+        "pt-BR": [
+          "registro de crises",
+          "calendário de crises"
+        ],
+        "ru": [
+          "журнал приступ",
+          "календарь приступ"
+        ],
         "zh-CN": []
       }
     },
@@ -2059,7 +2131,9 @@
       "forbidden": {
         "de": [],
         "en": [],
-        "fr": ["insight"],
+        "fr": [
+          "insight"
+        ],
         "es": [],
         "it": [],
         "pl": [
@@ -2396,15 +2470,30 @@
         }
       ],
       "forbidden": {
-        "de": ["Notfallausweis", "Notfallpass"],
-        "en": ["emergency pass"],
+        "de": [
+          "Notfallausweis",
+          "Notfallpass"
+        ],
+        "en": [
+          "emergency pass"
+        ],
         "fr": [],
         "es": [],
         "it": [],
-        "pl": ["paszport ratunkow"],
-        "ko": ["응급카드", "비상 카드"],
-        "nl": ["noodpas"],
-        "pt-BR": ["ficha de emergência", "passe de emergência"],
+        "pl": [
+          "paszport ratunkow"
+        ],
+        "ko": [
+          "응급카드",
+          "비상 카드"
+        ],
+        "nl": [
+          "noodpas"
+        ],
+        "pt-BR": [
+          "ficha de emergência",
+          "passe de emergência"
+        ],
         "ru": [],
         "zh-CN": []
       }
@@ -2466,19 +2555,32 @@
       ],
       "forbidden": {
         "de": [],
-        "en": ["Anamnesis"],
-        "fr": ["Anamnèse"],
-        "es": ["Anamnesis"],
+        "en": [
+          "Anamnesis"
+        ],
+        "fr": [
+          "Anamnèse"
+        ],
+        "es": [
+          "Anamnesis"
+        ],
         "it": [],
-        "pl": ["anamnez", "wywiad zdrowotn"],
-        "ko": ["문진"],
+        "pl": [
+          "anamnez",
+          "wywiad zdrowotn"
+        ],
+        "ko": [
+          "문진"
+        ],
         "nl": [
           {
             "text": "anamnese",
             "wholeWord": true
           }
         ],
-        "pt-BR": ["Anamnese"],
+        "pt-BR": [
+          "Anamnese"
+        ],
         "ru": [
           "медицинский анамнез",
           "медицинского анамнез",
@@ -2535,9 +2637,15 @@
       "forbidden": {
         "de": [],
         "en": [],
-        "fr": ["dossier médical"],
-        "es": ["historial médico"],
-        "it": ["cartella clinica"],
+        "fr": [
+          "dossier médical"
+        ],
+        "es": [
+          "historial médico"
+        ],
+        "it": [
+          "cartella clinica"
+        ],
         "pl": [],
         "ko": [],
         "nl": [],
@@ -2613,7 +2721,10 @@
         }
       ],
       "forbidden": {
-        "de": ["Gesundheitsbericht", "Arztreport"],
+        "de": [
+          "Gesundheitsbericht",
+          "Arztreport"
+        ],
         "en": [
           {
             "text": "health report",
@@ -2627,7 +2738,10 @@
           "compte rendu médical",
           "rapport personnel de santé"
         ],
-        "es": ["informe de salud", "informes de salud"],
+        "es": [
+          "informe de salud",
+          "informes de salud"
+        ],
         "it": [
           "rapporto sanitario",
           "rapporto personale di salute",
@@ -2646,14 +2760,21 @@
           "raporcie medyczn",
           "raport o zdrowiu"
         ],
-        "ko": ["진료 보고서", "건강 리포트", "건강 보고서"],
+        "ko": [
+          "진료 보고서",
+          "건강 리포트",
+          "건강 보고서"
+        ],
         "nl": [
           "gezondheidsrapport",
           "artsrapport",
           "doktersrapport",
           "medisch rapport"
         ],
-        "pt-BR": ["relatório de saúde", "relatório pessoal de saúde"],
+        "pt-BR": [
+          "relatório de saúde",
+          "relatório pessoal de saúde"
+        ],
         "ru": [
           "отчёт о здоровье",
           "отчет о здоровье",
@@ -2731,19 +2852,37 @@
       ],
       "shortKey": "measurements.shortTypeHealthScore",
       "forbidden": {
-        "de": ["Health Score", "Health-Score", "Gesundheits-Score"],
+        "de": [
+          "Health Score",
+          "Health-Score",
+          "Gesundheits-Score"
+        ],
         "en": [
           {
             "text": "Health Score",
             "caseSensitive": true
           }
         ],
-        "fr": ["score santé"],
+        "fr": [
+          "score santé"
+        ],
         "es": [],
-        "it": ["health score", "punteggio salute"],
-        "pl": ["Health Score", "Health-Score"],
-        "ko": ["건강점수", "헬스 스코어"],
-        "nl": ["Health Score", "gezondheids-score"],
+        "it": [
+          "health score",
+          "punteggio salute"
+        ],
+        "pl": [
+          "Health Score",
+          "Health-Score"
+        ],
+        "ko": [
+          "건강점수",
+          "헬스 스코어"
+        ],
+        "nl": [
+          "Health Score",
+          "gezondheids-score"
+        ],
         "pt-BR": [
           {
             "text": "Pontuação de Saúde",
@@ -2751,7 +2890,10 @@
           },
           "escore de saúde"
         ],
-        "ru": ["Health Score", "индекс здоровья"],
+        "ru": [
+          "Health Score",
+          "индекс здоровья"
+        ],
         "zh-CN": []
       }
     },
@@ -3324,7 +3466,9 @@
         "pl": [],
         "ko": [],
         "nl": [],
-        "pt-BR": ["pontuação do sono"],
+        "pt-BR": [
+          "pontuação do sono"
+        ],
         "ru": [],
         "zh-CN": []
       }
@@ -3457,14 +3601,18 @@
         }
       ],
       "forbidden": {
-        "de": ["Push-Relais"],
+        "de": [
+          "Push-Relais"
+        ],
         "en": [],
         "fr": [],
         "es": [],
         "it": [],
         "pl": [],
         "ko": [],
-        "nl": ["push-relay"],
+        "nl": [
+          "push-relay"
+        ],
         "pt-BR": [],
         "ru": [],
         "zh-CN": []
@@ -3519,7 +3667,10 @@
         "de": [],
         "en": [],
         "fr": [],
-        "es": ["actividad en vivo", "actividades en vivo"],
+        "es": [
+          "actividad en vivo",
+          "actividades en vivo"
+        ],
         "it": [],
         "pl": [],
         "ko": [],
@@ -3587,9 +3738,15 @@
         }
       ],
       "forbidden": {
-        "de": ["Vormund"],
+        "de": [
+          "Vormund"
+        ],
         "en": [],
-        "fr": ["tuteur", "tutrice", "tutelle"],
+        "fr": [
+          "tuteur",
+          "tutrice",
+          "tutelle"
+        ],
         "es": [
           {
             "text": "tutor",
@@ -3609,12 +3766,31 @@
           },
           "tutela"
         ],
-        "it": ["tutor", "tutel"],
-        "pl": ["opiekując", "opiekun prawn"],
-        "ko": ["후견인", "법정 대리인"],
-        "nl": ["voogd"],
-        "pt-BR": ["guardião", "guardiões", "guardiã", "tutor legal"],
-        "ru": ["опекун", "попечител"],
+        "it": [
+          "tutor",
+          "tutel"
+        ],
+        "pl": [
+          "opiekując",
+          "opiekun prawn"
+        ],
+        "ko": [
+          "후견인",
+          "법정 대리인"
+        ],
+        "nl": [
+          "voogd"
+        ],
+        "pt-BR": [
+          "guardião",
+          "guardiões",
+          "guardiã",
+          "tutor legal"
+        ],
+        "ru": [
+          "опекун",
+          "попечител"
+        ],
         "zh-CN": []
       }
     },
@@ -3665,10 +3841,20 @@
         }
       ],
       "forbidden": {
-        "de": ["betreutes Profil", "betreuten Profil", "Kinderprofil"],
-        "en": ["child profile", "dependent profile"],
+        "de": [
+          "betreutes Profil",
+          "betreuten Profil",
+          "Kinderprofil"
+        ],
+        "en": [
+          "child profile",
+          "dependent profile"
+        ],
         "fr": [],
-        "es": ["perfil administrado", "perfiles administrados"],
+        "es": [
+          "perfil administrado",
+          "perfiles administrados"
+        ],
         "it": [],
         "pl": [
           "zarządzany profil",
@@ -3676,10 +3862,21 @@
           "zarządzanym profil",
           "profil dziecka"
         ],
-        "ko": ["자녀 프로필"],
-        "nl": ["kindprofiel"],
-        "pt-BR": ["perfil infantil", "perfil de dependente"],
-        "ru": ["детский профиль", "профиль ребёнка", "профиль ребенка"],
+        "ko": [
+          "자녀 프로필"
+        ],
+        "nl": [
+          "kindprofiel"
+        ],
+        "pt-BR": [
+          "perfil infantil",
+          "perfil de dependente"
+        ],
+        "ru": [
+          "детский профиль",
+          "профиль ребёнка",
+          "профиль ребенка"
+        ],
         "zh-CN": []
       }
     },
@@ -3741,15 +3938,25 @@
         }
       ],
       "forbidden": {
-        "de": ["Freigabe-Link"],
-        "en": ["clinician link", "doctor share link"],
-        "fr": ["lien clinicien", "liens cliniciens"],
+        "de": [
+          "Freigabe-Link"
+        ],
+        "en": [
+          "clinician link",
+          "doctor share link"
+        ],
+        "fr": [
+          "lien clinicien",
+          "liens cliniciens"
+        ],
         "es": [
           "enlace compartido",
           "enlaces compartidos",
           "enlaces para profesionales"
         ],
-        "it": ["link di condivisione con i medici"],
+        "it": [
+          "link di condivisione con i medici"
+        ],
         "pl": [
           "link do udostępni",
           "linki do udostępni",
@@ -3758,8 +3965,16 @@
           "linków dla lekarz",
           "udostępniania dla lekarz"
         ],
-        "ko": ["공유링크", "의료진 링크", "의료진용 링크"],
-        "nl": ["deel-link", "deellinks voor arts", "links voor zorgverlener"],
+        "ko": [
+          "공유링크",
+          "의료진 링크",
+          "의료진용 링크"
+        ],
+        "nl": [
+          "deel-link",
+          "deellinks voor arts",
+          "links voor zorgverlener"
+        ],
         "pt-BR": [
           "link para profissionais",
           "links para profissionais",
@@ -3900,9 +4115,14 @@
         "en": [],
         "fr": [],
         "es": [],
-        "it": ["fonte dati", "fonti dati"],
+        "it": [
+          "fonte dati",
+          "fonti dati"
+        ],
         "pl": [],
-        "ko": ["데이터 원본"],
+        "ko": [
+          "데이터 원본"
+        ],
         "nl": [],
         "pt-BR": [],
         "ru": [],
@@ -3971,7 +4191,9 @@
         }
       ],
       "forbidden": {
-        "de": ["still seit"],
+        "de": [
+          "still seit"
+        ],
         "en": [],
         "fr": [],
         "es": [],
@@ -4073,7 +4295,9 @@
       ],
       "shortKey": "measurements.shortTypeRestingHeartRate",
       "forbidden": {
-        "de": ["Ruheherzfrequenz"],
+        "de": [
+          "Ruheherzfrequenz"
+        ],
         "en": [],
         "fr": [],
         "es": [],
@@ -4158,7 +4382,10 @@
         }
       ],
       "forbidden": {
-        "de": ["viszerales Fett", "viszeralen Fett"],
+        "de": [
+          "viszerales Fett",
+          "viszeralen Fett"
+        ],
         "en": [],
         "fr": [],
         "es": [],
@@ -4260,12 +4487,22 @@
         "de": [],
         "en": [],
         "fr": [],
-        "es": ["glucosa en sangre"],
+        "es": [
+          "glucosa en sangre"
+        ],
         "it": [],
-        "pl": ["glukoza we krwi", "glukozy we krwi", "poziom glukozy"],
+        "pl": [
+          "glukoza we krwi",
+          "glukozy we krwi",
+          "poziom glukozy"
+        ],
         "ko": [],
-        "nl": ["bloedsuiker"],
-        "pt-BR": ["glicose no sangue"],
+        "nl": [
+          "bloedsuiker"
+        ],
+        "pt-BR": [
+          "glicose no sangue"
+        ],
         "ru": [],
         "zh-CN": []
       }
@@ -4364,7 +4601,10 @@
         "it": [],
         "pl": [],
         "ko": [],
-        "nl": ["zuurstofverzadiging", "bloedzuurstof"],
+        "nl": [
+          "zuurstofverzadiging",
+          "bloedzuurstof"
+        ],
         "pt-BR": [],
         "ru": [],
         "zh-CN": []
@@ -4438,7 +4678,9 @@
           }
         ],
         "it": [],
-        "pl": ["ud./min"],
+        "pl": [
+          "ud./min"
+        ],
         "ko": [],
         "nl": [],
         "pt-BR": [],
@@ -4529,14 +4771,18 @@
         }
       ],
       "forbidden": {
-        "de": ["Workout"],
+        "de": [
+          "Workout"
+        ],
         "en": [],
         "fr": [],
         "es": [],
         "it": [],
         "pl": [],
         "ko": [],
-        "nl": ["workout"],
+        "nl": [
+          "workout"
+        ],
         "pt-BR": [],
         "ru": [],
         "zh-CN": []
@@ -4704,14 +4950,21 @@
         }
       ],
       "forbidden": {
-        "de": ["Treppendaten", "Treppenwerte"],
+        "de": [
+          "Treppendaten",
+          "Treppenwerte"
+        ],
         "en": [],
         "fr": [],
         "es": [],
         "it": [],
         "pl": [],
         "ko": [],
-        "nl": ["trappen gelopen", "gelopen trappen", "trappen beklommen"],
+        "nl": [
+          "trappen gelopen",
+          "gelopen trappen",
+          "trappen beklommen"
+        ],
         "pt-BR": [],
         "ru": [],
         "zh-CN": []
@@ -9315,7 +9568,9 @@
         "ko": [],
         "nl": [],
         "pt-BR": [],
-        "ru": ["обезжиренн"],
+        "ru": [
+          "обезжиренн"
+        ],
         "zh-CN": []
       }
     },
@@ -9970,7 +10225,9 @@
         }
       ],
       "forbidden": {
-        "de": ["Atemaussetzer"],
+        "de": [
+          "Atemaussetzer"
+        ],
         "en": [],
         "fr": [],
         "es": [],
@@ -11677,7 +11934,9 @@
       "shortKey": "measurements.shortTypeAfibBurden",
       "forbidden": {
         "de": [],
-        "en": ["AFib history"],
+        "en": [
+          "AFib history"
+        ],
         "fr": [],
         "es": [],
         "it": [],
